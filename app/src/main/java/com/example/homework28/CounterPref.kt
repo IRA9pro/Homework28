@@ -5,7 +5,7 @@ import androidx.core.content.edit
 
 class CounterPref(context: Context) {
 
-    val pref = context.getSharedPreferences("", Context.MODE_PRIVATE)
+    val pref = context.getSharedPreferences("Counter", Context.MODE_PRIVATE)
 
     fun count() {
         if (getCountSign())
